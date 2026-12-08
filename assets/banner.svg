@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="100%" role="img" aria-label="Ellen Mateus — Backend &amp; Full-Stack Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#131c31" />
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.0" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.38" />
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.15s infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Terminal Card -->
+  <rect x="1" y="1" width="918" height="308" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="1" y="43" width="918" height="265" rx="0" fill="url(#grid)" />
+
+  <!-- Subtle top glow line -->
+  <rect x="24" y="43" width="872" height="1" fill="url(#accentGlow)" />
+
+  <!-- Window Title Bar -->
+  <path d="M 1 15 Q 1 1 15 1 L 905 1 Q 919 1 919 15 L 919 43 L 1 43 Z" fill="url(#topBar)" />
+  <line x1="1" y1="43" x2="919" y2="43" stroke="#1e293b" stroke-width="1.2" />
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="22" r="5.5" fill="#ef4444" />
+  <circle cx="43" cy="22" r="5.5" fill="#f59e0b" />
+  <circle cx="62" cy="22" r="5.5" fill="#10b981" />
+
+  <!-- Terminal Window Title -->
+  <text x="460" y="26" text-anchor="middle" class="mono" font-size="12.5" fill="#94a3b8">ellen@craft:~/architecture — zsh</text>
+  <text x="892" y="26" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">UTF-8</text>
+
+  <!-- Prompt Line -->
+  <text x="38" y="82" class="mono" font-size="13.5">
+    <tspan fill="#10b981" font-weight="700">➜</tspan>
+    <tspan fill="#38bdf8" font-weight="600"> ~</tspan>
+    <tspan fill="#94a3b8"> whoami --profile</tspan>
+  </text>
+
+  <!-- Main Heading -->
+  <text x="38" y="132" class="sans" font-size="38" font-weight="700" fill="#f8fafc" letter-spacing="-0.6">Ellen Mateus</text>
+
+  <!-- Subtitle / Role -->
+  <text x="38" y="162" class="mono" font-size="15.5" font-weight="500">
+    <tspan fill="#38bdf8">Backend &amp; Full-Stack Developer</tspan>
+    <tspan fill="#475569"> // </tspan>
+    <tspan fill="#e2e8f0">Java • TypeScript • Applied AI</tspan>
+  </text>
+
+  <!-- Value Proposition (2 clean lines) -->
+  <text x="38" y="200" class="sans" font-size="14.5" fill="#cbd5e1">
+    Construindo software onde <tspan fill="#fbbf24" font-weight="600">arquitetura limpa</tspan> encontra problemas do mundo real —
+  </text>
+  <text x="38" y="222" class="sans" font-size="14.5" fill="#cbd5e1">
+    da robustez do ecossistema Java à agilidade de produtos modernos com TypeScript e IA aplicada.
+  </text>
+
+  <!-- Divider inside terminal -->
+  <line x1="38" y1="248" x2="882" y2="248" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Status Bar / Metadata -->
+  <text x="38" y="276" class="mono" font-size="12.5">
+    <tspan fill="#10b981">●</tspan>
+    <tspan fill="#94a3b8"> ADS @ FATEC (2026)</tspan>
+    <tspan fill="#334155">   │   </tspan>
+    <tspan fill="#38bdf8">◆</tspan>
+    <tspan fill="#94a3b8"> Ex-Compass UOL</tspan>
+    <tspan fill="#334155">   │   </tspan>
+    <tspan fill="#fbbf24">⚡</tspan>
+    <tspan fill="#94a3b8"> Building: SGQ-NEXUS</tspan>
+  </text>
+
+  <!-- Blinking Terminal Cursor on right -->
+  <rect x="868" y="264" width="8" height="15" rx="1.5" fill="#38bdf8" class="cursor" />
+</svg>
